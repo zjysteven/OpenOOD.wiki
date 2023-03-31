@@ -8,6 +8,8 @@
 
 * Fix bugs and improve efficiency for several methods
     * For example, OE
+    * Add validation for OpenGAN
+    * Fix that some methods used ID/OOD test samples for hyperparameter tuning
 
 * An easy-to-use evaluator
 
