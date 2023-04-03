@@ -1,4 +1,10 @@
 *  New methods
+    * MDS (penultimate layer only) and RMDS (relative MDS)
+    * RotPred
+    * Cutout and RandAugment
+    * SIO
+    * MixOE
+    * RegMixup
     * RankFeat
     * ASH
     * Watermarking
@@ -7,9 +13,15 @@
     * NPOS
 
 * Fix bugs and improve efficiency for several methods
-    * For example, OE
-    * Add validation for OpenGAN
-    * Fix that some methods used ID/OOD test samples for hyperparameter tuning
+    * Previous implementation for certain methods (e.g., KLM) used ID/OOD **test** samples for setup or hyperparameter search.
+    * Improve efficiency and remove redundancy for several postprocessors.
+    * Fix OE training bugs and recover the expected performance.
+    * ODIN and G-ODIN's postprocessors used input std (of CIFAR-10) for all datasets.
+    * Enable seeding for multiple independent training runs.
+    * Add validation for OpenGAN training.
+    * Fix the wrong loss of MCD training.
+    * Fix several bugs in the whole pipeline.
+    * Enable hyperparameter search for ReAct and KNN. The search list is taken from the papers.
 
 * An easy-to-use evaluator
 
@@ -20,3 +32,5 @@
 
 * A leaderboard with more accurate, comprehensive results
 
+* New architectures support
+    * ViT-B-16, Swin-T
