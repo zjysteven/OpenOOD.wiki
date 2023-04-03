@@ -1,5 +1,6 @@
 *  New methods
     * MDS (penultimate layer only) and RMDS (relative MDS)
+        * The earlier MDS is named MDSEns (MDS with feature Ensemble)
     * RotPred
     * Cutout and RandAugment
     * SIO
