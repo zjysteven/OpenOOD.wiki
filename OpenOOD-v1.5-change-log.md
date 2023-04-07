@@ -23,7 +23,7 @@
     * Fix the wrong loss of MCD training.
     * Fix several bugs in the whole pipeline.
     * Enable hyperparameter search for ReAct and KNN. The search list is taken from the papers.
-    * The "class_labels" in the provided imglist files of MOS ([here](https://github.com/Jingkang50/OpenOOD/issues/120)) are wrong. Also, MOS's code is designed to work with fine-tuning; training from scratch (which was the case in v1 results) won't work desirably.
+    * The "class_labels" in the provided imglist files of MOS ([here](https://github.com/Jingkang50/OpenOOD/issues/120)) are wrong. Also, MOS's code is designed to work with fine-tuning; training from scratch (which was the case in v1 results) won't work desirably. MOS evaluator was also wrong: Val ID data, rather than test ID data was used. 
 
 * An easy-to-use evaluator
 
