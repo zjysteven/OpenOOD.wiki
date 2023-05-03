@@ -1,19 +1,17 @@
 *  New methods
-    * MDS (penultimate layer only) and RMDS (relative MDS)
-        * The earlier MDS is named MDSEns (MDS with feature Ensemble)
-    * RotPred
-    * Cutout and RandAugment
-    * SIO
-    * MixOE
-    * RegMixup
-    * RankFeat
-    * ASH
-    * Watermarking
-    * SHE
-    * CIDER
-    * NPOS
+    * Mahalanobis detector that only uses the penultimate layer's features (named `MDS` or `mds`). In v1 the implemented MDS detector uses feature ensemble (i.e., collects multiple intermediate layers' features) and is now renamed to `MDSEns` or `mds_ensemble`. Empirically we find that `MDS` outperforms `MDSEns`. [Paper](https://papers.nips.cc/paper/2018/hash/abdeb6f575ac5c6676b747bca8d09cc2-Abstract.html)
+    * [Relative Mahalanobis](https://arxiv.org/abs/2106.09022) (named `RMDS` or `rmds`).
+    * [RotPred](https://papers.nips.cc/paper/2019/hash/a2b15837edac15df90721968986f7f8e-Abstract.html) (NeurIPS'19)
+    * Cutout, RandAugment, AugMix, DeepAugment
+    * [MixOE](https://openaccess.thecvf.com/content/WACV2023/html/Zhang_Mixture_Outlier_Exposure_Towards_Out-of-Distribution_Detection_in_Fine-Grained_Environments_WACV_2023_paper.html) (WACV'23)
+    * [RegMixup](https://openreview.net/forum?id=5j6fWcPccO) (ICLR'23)
+    * [RankFeat](https://openreview.net/forum?id=-deKNiSOXLG) (NeurIPS'22)
+    * [ASH](https://openreview.net/forum?id=ndYXTEL6cZz) (ICLR'23)
+    * [SHE](https://openreview.net/forum?id=KkazG4lgKL) (ICLR'23)
+    * [CIDER](https://openreview.net/forum?id=aEFaE0W5pAd) (ICLR'23)
+    * [NPOS](https://openreview.net/forum?id=JHklpEZqduQ) (ICLR'23)
 
-* Fix bugs and improve efficiency for several methods
+* Fixed bugs and improved efficiency for several methods
     * Previous implementation for certain methods (e.g., KLM) used ID/OOD **test** samples for setup or hyperparameter search.
     * Improve efficiency and remove redundancy for several postprocessors.
     * Fix OE training bugs and recover the expected performance.
